@@ -1,5 +1,15 @@
 package com.loops;
 
-public class TableWithoutMultiple {
+import java.util.Scanner;
 
+public class TableWithoutMultiple {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int result = 0;
+        for (int i = 1; i <= 10; i++) {
+            result += n;
+            System.out.println(n + " x " + i + " = " + result);
+        }
+    }
 }
