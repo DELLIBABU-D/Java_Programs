@@ -1,4 +1,4 @@
-package Conditional_Operator;
+package com.Conditional_Operator;
 
 import java.util.Scanner;
 

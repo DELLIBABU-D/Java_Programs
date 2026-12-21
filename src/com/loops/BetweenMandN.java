@@ -2,7 +2,7 @@ package com.loops;
 
 import java.util.Scanner;
 
-public class BetweenMandN {s
+public class BetweenMandN{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter M: ");

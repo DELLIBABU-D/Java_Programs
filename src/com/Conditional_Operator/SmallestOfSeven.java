@@ -1,8 +1,8 @@
-package Conditional_Operator;
+package com.Conditional_Operator;
 
 import java.util.Scanner;
 
-public class LargestOfSeven {
+public class SmallestOfSeven {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter first number: ");
@@ -19,14 +19,14 @@ public class LargestOfSeven {
         int f = sc.nextInt();
         System.out.print("Enter seventh number: ");
         int g = sc.nextInt();
-        int largest = a;
-        largest = (b > largest) ? b : largest;
-        largest = (c > largest) ? c : largest;
-        largest = (d > largest) ? d : largest;
-        largest = (e > largest) ? e : largest;
-        largest = (f > largest) ? f : largest;
-        largest = (g > largest) ? g : largest;
-        System.out.println("Largest number is: " + largest);
+        int smallest = a;
+        smallest = (b < smallest) ? b : smallest;
+        smallest = (c < smallest) ? c : smallest;
+        smallest = (d < smallest) ? d : smallest;
+        smallest = (e < smallest) ? e : smallest;
+        smallest = (f < smallest) ? f : smallest;
+        smallest = (g < smallest) ? g : smallest;
+        System.out.println("Smallest number is: " + smallest);
         sc.close();
     }
 }
